@@ -1,12 +1,12 @@
 {
-  "version": "3.4.5",
-  "buildNumber": 28,
+  "version": "3.4.6",
+  "buildNumber": 29,
   "apkUrl": "https://arpandowari.github.io/arpavibe/downloads/arpavibe-latest.apk",
   "abiApkUrls": {
     "arm64-v8a": "https://arpandowari.github.io/arpavibe/downloads/app-arm64-v8a-release.apk",
     "armeabi-v7a": "https://arpandowari.github.io/arpavibe/downloads/app-armeabi-v7a-release.apk",
     "x86_64": "https://arpandowari.github.io/arpavibe/downloads/app-x86_64-release.apk"
   },
-  "releaseNotes": "v3.4.5 — Fixed YouTube Music playback, Stop on Close & Android 14 notification cleanup, smooth artwork gestures (-10s/+10s, swipe, minimize), Spotify-style compact login/splash, and direct in-app updates.",
+  "releaseNotes": "v3.4.6 — YouTube Music playback fix, Stop on Close & Android 14 notification cleanup, smooth artwork gestures (-10s/+10s, swipe, minimize), compact Spotify-style login/splash, and direct in-app OTA updates.",
   "isForceUpdate": false
 }

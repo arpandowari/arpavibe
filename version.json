@@ -7,6 +7,6 @@
     "armeabi-v7a": "https://arpandowari.github.io/arpavibe/downloads/app-armeabi-v7a-release.apk",
     "x86_64": "https://arpandowari.github.io/arpavibe/downloads/app-x86_64-release.apk"
   },
-  "releaseNotes": "v3.4.8 — Fixed rapid Next/Prev & 120Hz fast-seek crashes, fixed Voice Search & Song Identifier in Search, and wider active search bar.",
+  "releaseNotes": "v3.4.8 — Fixed intermittent notification player, rapid Next/Prev & 120Hz fast-seek crashes, Voice Search & Song Identifier fixes, and wider active search bar.",
   "isForceUpdate": false
 }

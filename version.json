@@ -1,12 +1,12 @@
 {
-  "version": "3.4.6",
-  "buildNumber": 29,
+  "version": "3.4.7",
+  "buildNumber": 30,
   "apkUrl": "https://arpandowari.github.io/arpavibe/downloads/arpavibe-latest.apk",
   "abiApkUrls": {
     "arm64-v8a": "https://arpandowari.github.io/arpavibe/downloads/app-arm64-v8a-release.apk",
     "armeabi-v7a": "https://arpandowari.github.io/arpavibe/downloads/app-armeabi-v7a-release.apk",
     "x86_64": "https://arpandowari.github.io/arpavibe/downloads/app-x86_64-release.apk"
   },
-  "releaseNotes": "v3.4.6 — YouTube Music playback fix, Stop on Close & Android 14 notification cleanup, smooth artwork gestures (-10s/+10s, swipe, minimize), compact Spotify-style login/splash, and direct in-app OTA updates.",
+  "releaseNotes": "v3.4.7 — Train & low-network playback resilience (2-min buffer + disk pre-caching + 96k auto-recovery), YouTube Music Wave 2 playback fix, zero duplicate song suggestions on Search, and cleaner Home screen.",
   "isForceUpdate": false
 }

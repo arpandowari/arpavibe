@@ -1,12 +1,12 @@
 {
-  "version": "3.4.7",
-  "buildNumber": 30,
+  "version": "3.4.8",
+  "buildNumber": 31,
   "apkUrl": "https://arpandowari.github.io/arpavibe/downloads/arpavibe-latest.apk",
   "abiApkUrls": {
     "arm64-v8a": "https://arpandowari.github.io/arpavibe/downloads/app-arm64-v8a-release.apk",
     "armeabi-v7a": "https://arpandowari.github.io/arpavibe/downloads/app-armeabi-v7a-release.apk",
     "x86_64": "https://arpandowari.github.io/arpavibe/downloads/app-x86_64-release.apk"
   },
-  "releaseNotes": "v3.4.7 — Train & low-network playback resilience (2-min buffer + disk pre-caching + 96k auto-recovery), YouTube Music Wave 2 playback fix, zero duplicate song suggestions on Search, and cleaner Home screen.",
+  "releaseNotes": "v3.4.8 — Fixed rapid Next/Prev & 120Hz fast-seek crashes, fixed Voice Search & Song Identifier in Search, and wider active search bar.",
   "isForceUpdate": false
 }

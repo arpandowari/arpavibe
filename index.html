@@ -18,11 +18,13 @@
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="ArpaVibe — Free Music App by Arpan Dowari">
     <meta property="og:url" content="https://arpandowari.github.io/arpavibe/">
     <meta property="og:title" content="ArpaVibe — Free Music Streaming App &amp; Offline Player by Arpan Dowari">
     <meta property="og:description" content="Free, ad-free Android music streaming app by Arpan Dowari. Features word-synced lyrics, adaptive 320kbps audio, Daily Taste Mix, Vibe Rooms, and offline downloads.">
     <meta property="og:image" content="https://arpandowari.github.io/arpavibe/assets/app_screenshot_original.png">
+    <meta property="og:image:alt" content="ArpaVibe free Android music streaming player interface with synced lyrics">
     
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
@@ -30,9 +32,11 @@
     <meta property="twitter:title" content="ArpaVibe — Free Music App by Arpan Dowari | Download Android APK v3.4.6">
     <meta property="twitter:description" content="Stream free music without ads, read real-time word-by-word lyrics, and download songs offline on Android with ArpaVibe (Arpan Music App).">
     <meta property="twitter:image" content="https://arpandowari.github.io/arpavibe/assets/app_screenshot_original.png">
+    <meta name="twitter:creator" content="Arpan Dowari">
     
-    <!-- Canonical URL -->
+    <!-- Canonical URL & App Manifest -->
     <link rel="canonical" href="https://arpandowari.github.io/arpavibe/">
+    <link rel="manifest" href="manifest.webmanifest">
     
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="assets/app_logo_original.png">
@@ -47,7 +51,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <!-- CSS Stylesheet -->
-    <link rel="stylesheet" href="style.css?v=8">
+    <link rel="stylesheet" href="style.css?v=9">
     
     <!-- JSON-LD Structured Data Schema: MobileApplication & Creator -->
     <script type="application/ld+json">
@@ -55,17 +59,19 @@
       "@context": "https://schema.org",
       "@type": "MobileApplication",
       "name": "ArpaVibe",
-      "alternateName": ["Arpa Vibe", "Arpan Dowari App", "Arpan Music App"],
+      "alternateName": ["Arpa Vibe", "Arpan Dowari App", "Arpan Music App", "Arpan Music Streaming App"],
       "operatingSystem": "Android 5.0+",
       "applicationCategory": "MusicApplication",
       "softwareVersion": "3.4.6",
+      "dateModified": "2026-11-28",
+      "inLanguage": ["en", "hi", "bn", "pa", "ta", "te"],
       "fileSize": "24.9MB",
       "url": "https://arpandowari.github.io/arpavibe/",
       "downloadUrl": "https://arpandowari.github.io/arpavibe/downloads/arpavibe-latest.apk",
       "author": {
         "@type": "Person",
         "name": "Arpan Dowari",
-        "url": "https://github.com/arpandowari"
+        "url": "https://arpandowari.github.io/arpavibe/#about-creator"
       },
       "publisher": {
         "@type": "Person",
@@ -82,6 +88,7 @@
         "ratingValue": "4.9",
         "ratingCount": "1480"
       },
+      "keywords": "free music app, free music streaming app, ad-free music player android, Arpan Dowari app, Arpan music app, offline music downloader, word-by-word synced lyrics",
       "featureList": [
         "100% Free & Ad-Free Music Streaming App",
         "Real-Time Word-by-Word Synced Lyrics (5 Platforms)",
@@ -108,6 +115,70 @@
       "name": "ArpaVibe — Free Music App by Arpan Dowari",
       "alternateName": ["Arpan Music App", "Arpan Dowari App", "Arpa Vibe"],
       "url": "https://arpandowari.github.io/arpavibe/"
+    }
+    </script>
+
+    <!-- JSON-LD Structured Data Schema: HowTo Install APK -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "How to Download and Install ArpaVibe Free Music App on Android",
+      "description": "Install ArpaVibe (Arpan Music App) v3.4.6 on Android for ad-free music streaming, word-synced lyrics, and offline song downloads.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Download the ArpaVibe Android APK",
+          "text": "Tap the Download Latest Android APK (v3.4.6) button or choose arm64-v8a for modern Android phones."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Open the Downloaded File",
+          "text": "Open arpavibe-latest.apk from your browser downloads or Android Files app."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Allow App Installation & Install",
+          "text": "If prompted by Android, enable Install Unknown Apps for your browser and tap Install."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Stream Free Music & Stay Updated",
+          "text": "Launch ArpaVibe to stream ad-free music, download tracks offline, and install future updates directly inside Settings."
+        }
+      ]
+    }
+    </script>
+
+    <!-- JSON-LD Structured Data Schema: BreadcrumbList -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ArpaVibe Home",
+          "item": "https://arpandowari.github.io/arpavibe/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Why Free ArpaVibe",
+          "item": "https://arpandowari.github.io/arpavibe/#why-arpavibe"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Download Android APK",
+          "item": "https://arpandowari.github.io/arpavibe/#download-section"
+        }
+      ]
     }
     </script>
 
@@ -164,6 +235,22 @@
             "@type": "Answer",
             "text": "Most modern Android phones (Android 8–15) use arm64-v8a (24.9 MB). Older 32-bit Android phones use armeabi-v7a (24.4 MB), and emulators/ChromeOS use x86_64. Built-in in-app updates automatically select and install the right APK for your phone."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "What makes ArpaVibe better than paid music streaming apps in 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Unlike ad-heavy free tiers on paid apps, ArpaVibe offers unlimited skips, zero audio ads, background playback, 320kbps adaptive streaming, word-by-word synced lyrics, and offline song downloads completely free."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which music languages and moods does ArpaVibe support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ArpaVibe streams Hindi, Bengali, Punjabi, Tamil, Telugu, English, Lofi, Acoustic, Workout, Romantic, and Devotional tracks with personalized mood filters and Daily Taste Mix playlists."
+          }
         }
       ]
     }
@@ -179,6 +266,7 @@
             </a>
             <nav class="nav-menu" id="navMenu">
                 <a href="#features" class="nav-item">Features</a>
+                <a href="#why-arpavibe" class="nav-item">Why Free</a>
                 <a href="#release-notes" class="nav-item">What's New</a>
                 <a href="#vibe-tuner" class="nav-item">Interactive Vibe</a>
                 <a href="#showcase" class="nav-item">Showcase</a>
@@ -231,7 +319,7 @@
                 
                 <div class="hero-visual">
                     <div class="visual-wrapper">
-                        <img src="assets/app_screenshot_original.png" alt="ArpaVibe Android Music App Player Screen View showing high-quality UI details" class="hero-mockup">
+                        <img src="assets/app_screenshot_original.png" alt="ArpaVibe Android Music App Player Screen View showing high-quality UI details" class="hero-mockup" decoding="async">
                     </div>
                 </div>
             </div>
@@ -711,7 +799,7 @@
                     <div class="player-body">
                         <div class="album-art-container">
                             <div class="album-art-disc" id="album-art-disc">
-                                <img src="assets/app_logo_original.png" alt="Mock Album Art" id="player-album-art">
+                                <img src="assets/app_logo_original.png" alt="ArpaVibe Live Vibe Player Album Art" id="player-album-art" loading="lazy" decoding="async">
                             </div>
                             <div class="equalizer-bars" id="eq-waves">
                                 <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
@@ -757,7 +845,7 @@
                 <div class="showcase-grid">
                     <div class="showcase-item">
                         <div class="showcase-img-wrapper">
-                            <img src="assets/app_screenshot_original.png" alt="ArpaVibe music app home screen UI showing user greeting and mood chips" class="showcase-image">
+                            <img src="assets/app_screenshot_original.png" alt="ArpaVibe free music streaming app home screen UI showing user greeting and mood chips" class="showcase-image" loading="lazy" decoding="async">
                         </div>
                         <h3>Dynamic Greeting Cards</h3>
                         <p>Enjoy a tailored greeting card matching the exact hour of the day (morning, afternoon, evening, night) with an elegant profile view.</p>
@@ -765,7 +853,7 @@
                     
                     <div class="showcase-item">
                         <div class="showcase-img-wrapper">
-                            <img src="assets/app_screenshot_2.jpg" alt="ArpaVibe full-screen music player view with word-synced lyrics" class="showcase-image">
+                            <img src="assets/app_screenshot_2.jpg" alt="ArpaVibe full-screen music player view with word-synced lyrics by Arpan Dowari" class="showcase-image" loading="lazy" decoding="async">
                         </div>
                         <h3>Immersive Player View</h3>
                         <p>Our gorgeous player page displays large visual album covers, rotating vinyl art, high-fidelity timeline controls, and crisp solid-color themes.</p>
@@ -803,6 +891,75 @@
             </div>
         </section>
 
+        <!-- Why ArpaVibe Beats Paid Streaming Apps & Supported Languages -->
+        <section id="why-arpavibe" class="comparison-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="badge-section"><i class="fa-solid fa-crown"></i> Free Forever Music Experience</div>
+                    <h2>Why ArpaVibe Beats Paid Streaming Apps</h2>
+                    <p>Compare ArpaVibe (Arpan Dowari App) with ad-supported free music tiers and paid subscriptions on Android.</p>
+                </div>
+
+                <div class="comparison-wrapper">
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Feature</th>
+                                <th>ArpaVibe (Arpan Music App)</th>
+                                <th>Typical Free Music Tiers</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Monthly Subscription</td>
+                                <td><span class="badge-yes"><i class="fa-solid fa-check"></i> 100% Free Forever ($0)</span></td>
+                                <td><span class="badge-no">Paid plan required</span></td>
+                            </tr>
+                            <tr>
+                                <td>Audio &amp; Banner Ads</td>
+                                <td><span class="badge-yes"><i class="fa-solid fa-check"></i> Zero Ads &amp; Zero Interruptions</span></td>
+                                <td><span class="badge-no">Frequent audio/video ads</span></td>
+                            </tr>
+                            <tr>
+                                <td>Offline Song Downloads</td>
+                                <td><span class="badge-yes"><i class="fa-solid fa-check"></i> Unlimited MP3 / AAC Saves</span></td>
+                                <td><span class="badge-no">Locked behind Premium</span></td>
+                            </tr>
+                            <tr>
+                                <td>Word-by-Word Synced Lyrics</td>
+                                <td><span class="badge-yes"><i class="fa-solid fa-check"></i> 5 Platforms + Tap-to-Seek</span></td>
+                                <td><span class="badge-no">Limited or line-only</span></td>
+                            </tr>
+                            <tr>
+                                <td>Adaptive Stream Quality</td>
+                                <td><span class="badge-yes"><i class="fa-solid fa-check"></i> Auto 96k / 160k / 320k Hi-Fi</span></td>
+                                <td><span class="badge-no">Capped at lower bitrate</span></td>
+                            </tr>
+                            <tr>
+                                <td>Unlimited Skips &amp; Background Play</td>
+                                <td><span class="badge-yes"><i class="fa-solid fa-check"></i> Full Controls + Lock Screen</span></td>
+                                <td><span class="badge-no">Hourly skip limits</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="genre-hub">
+                    <h3>Stream Free Music Across Languages &amp; Moods</h3>
+                    <div class="genre-pills">
+                        <span class="genre-pill"><i class="fa-solid fa-music"></i> Hindi Bollywood Hits</span>
+                        <span class="genre-pill"><i class="fa-solid fa-music"></i> Bengali &amp; Rabindra Sangeet</span>
+                        <span class="genre-pill"><i class="fa-solid fa-music"></i> Punjabi Pop &amp; Bhangra</span>
+                        <span class="genre-pill"><i class="fa-solid fa-music"></i> Tamil &amp; Telugu Melodies</span>
+                        <span class="genre-pill"><i class="fa-solid fa-headphones"></i> English Pop &amp; Chill Lofi</span>
+                        <span class="genre-pill"><i class="fa-solid fa-bolt"></i> Workout &amp; Bass Boost</span>
+                        <span class="genre-pill"><i class="fa-solid fa-heart"></i> Romantic &amp; Acoustic</span>
+                        <span class="genre-pill"><i class="fa-solid fa-om"></i> Bhakti &amp; Devotional</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- About Creator: Arpan Dowari -->
         <section id="about-creator" class="creator-section">
             <div class="container">
@@ -811,7 +968,7 @@
                         <div class="badge-section"><i class="fa-solid fa-code"></i> About the Developer</div>
                         <h2>ArpaVibe — The Arpan Dowari Music App</h2>
                         <p>
-                            Created by independent developer <strong>Arpan Dowari</strong>, ArpaVibe (often searched as the <em>Arpan Dowari App</em> or <em>Arpan Music App</em>) brings together fast dual-source music streaming, studio audio controls, real-time Vibe Rooms co-listening, and offline MP3/AAC library management in one lightweight Android APK with zero ads.
+                            Created by independent developer <strong>Arpan Dowari</strong>, ArpaVibe (widely searched as the <em>Arpan Dowari App</em> and <em>Arpan Music App</em>) combines fast dual-source streaming, 5-platform word-synced lyrics, studio audio controls, real-time Vibe Rooms co-listening, and offline MP3/AAC downloads in one lightweight Android APK with zero ads.
                         </p>
                         <div class="creator-tags">
                             <span><i class="fa-solid fa-check"></i> 100% Free Music App</span>
@@ -821,8 +978,8 @@
                         </div>
                     </div>
                     <div class="creator-actions">
-                        <a href="https://github.com/arpandowari/arpavibe" target="_blank" rel="noopener" class="btn btn-secondary btn-large">
-                            <i class="fa-brands fa-github"></i> GitHub Repository
+                        <a href="#download-section" class="btn btn-primary btn-large">
+                            <i class="fa-brands fa-android"></i> Download Official APK (v3.4.6)
                         </a>
                     </div>
                 </div>
@@ -879,6 +1036,20 @@
                             <p>1. Choose <strong>arm64-v8a (24.9 MB)</strong> for almost all modern Android phones.<br>
                             2. Choose <strong>armeabi-v7a (24.4 MB)</strong> for older 32-bit Android phones.<br>
                             3. Open the downloaded APK from your Downloads folder, allow "Install from Unknown Sources" if prompted, and tap Install. Future updates install directly inside the app!</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">What makes ArpaVibe better than paid music streaming apps in 2026? <i class="fa-solid fa-chevron-down"></i></button>
+                        <div class="faq-answer">
+                            <p>Unlike restricted free tiers, ArpaVibe unlocks unlimited skips, background screen-off playback, zero audio ads, 320kbps adaptive streaming, word-by-word synced lyrics, and offline song downloads completely free.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">Which languages and music genres are available on ArpaVibe? <i class="fa-solid fa-chevron-down"></i></button>
+                        <div class="faq-answer">
+                            <p>ArpaVibe supports Hindi, Bengali, Punjabi, Tamil, Telugu, and English tracks across Bollywood, Lofi, Pop, Workout, Acoustic, Romantic, and Bhakti vibes with personalized Daily Taste Mix recommendations.</p>
                         </div>
                     </div>
                 </div>
@@ -943,6 +1114,7 @@
             <div class="footer-links">
                 <h4>Quick Links</h4>
                 <a href="#features">Features</a>
+                <a href="#why-arpavibe">Why ArpaVibe</a>
                 <a href="#release-notes">What's New (v3.4.6)</a>
                 <a href="#vibe-tuner">Interactive Vibe</a>
                 <a href="#showcase">App Showcase</a>
@@ -954,15 +1126,16 @@
                 <h4>Releases &amp; Info</h4>
                 <a href="#download-section">Download APKs</a>
                 <a href="version.json">OTA Manifest (JSON)</a>
+                <a href="manifest.webmanifest">App Manifest</a>
                 <a href="sitemap.xml">Sitemap</a>
-                <a href="https://github.com/arpandowari/arpavibe" target="_blank" rel="noopener">GitHub Releases</a>
             </div>
             
             <div class="footer-social">
-                <h4>Connect</h4>
+                <h4>App Access</h4>
                 <div class="social-icons">
-                    <a href="https://github.com/arpandowari/arpavibe" target="_blank" rel="noopener" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
-                    <a href="#download-section" aria-label="Android APK"><i class="fa-brands fa-android"></i></a>
+                    <a href="downloads/arpavibe-latest.apk" download aria-label="Download Android APK"><i class="fa-brands fa-android"></i></a>
+                    <a href="#vibe-tuner" aria-label="Interactive Vibe Player"><i class="fa-solid fa-headphones"></i></a>
+                    <a href="#faq" aria-label="Help & FAQs"><i class="fa-solid fa-circle-question"></i></a>
                 </div>
             </div>
         </div>

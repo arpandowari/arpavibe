@@ -1,12 +1,12 @@
 {
-  "version": "3.5.1",
-  "buildNumber": 33,
+  "version": "3.5.2",
+  "buildNumber": 34,
   "apkUrl": "https://arpandowari.github.io/arpavibe/downloads/arpavibe-latest.apk",
   "abiApkUrls": {
     "arm64-v8a": "https://arpandowari.github.io/arpavibe/downloads/app-arm64-v8a-release.apk",
     "armeabi-v7a": "https://arpandowari.github.io/arpavibe/downloads/app-armeabi-v7a-release.apk",
     "x86_64": "https://arpandowari.github.io/arpavibe/downloads/app-x86_64-release.apk"
   },
-  "releaseNotes": "v3.5.1 — Fixed frozen 0:00 timer & Play/Pause button desync on YouTube Music, fixed notification player disappearing after stop, and continuous Reverb slider alongside Bass & 3D Surround.",
+  "releaseNotes": "v3.5.2 — Fixed player screen opening immediately on song tap, resolved 0:00 timer stall & Play/Pause state, enabled native Android hardware Equalizer & persistent lockscreen player notification.",
   "isForceUpdate": false
 }

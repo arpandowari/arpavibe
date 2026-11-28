@@ -1,12 +1,12 @@
 {
-  "version": "3.5.0",
-  "buildNumber": 32,
+  "version": "3.5.1",
+  "buildNumber": 33,
   "apkUrl": "https://arpandowari.github.io/arpavibe/downloads/arpavibe-latest.apk",
   "abiApkUrls": {
     "arm64-v8a": "https://arpandowari.github.io/arpavibe/downloads/app-arm64-v8a-release.apk",
     "armeabi-v7a": "https://arpandowari.github.io/arpavibe/downloads/app-armeabi-v7a-release.apk",
     "x86_64": "https://arpandowari.github.io/arpavibe/downloads/app-x86_64-release.apk"
   },
-  "releaseNotes": "v3.5.0 — Real-time Reverb, 5-Band EQ, Speaker Loudness Boost, Bass & 3D Surround, Speed/Pitch controls, reliable media notification player, rapid-skip/120Hz seek crash fixes, Voice Search & Song Identifier, and train network buffering resilience.",
+  "releaseNotes": "v3.5.1 — Fixed frozen 0:00 timer & Play/Pause button desync on YouTube Music, fixed notification player disappearing after stop, and continuous Reverb slider alongside Bass & 3D Surround.",
   "isForceUpdate": false
 }

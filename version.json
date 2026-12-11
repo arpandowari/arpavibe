@@ -1,12 +1,12 @@
 {
-  "version": "3.5.3",
-  "buildNumber": 35,
+  "version": "3.5.4",
+  "buildNumber": 36,
   "apkUrl": "https://arpandowari.github.io/arpavibe/downloads/arpavibe-latest.apk",
   "abiApkUrls": {
     "arm64-v8a": "https://arpandowari.github.io/arpavibe/downloads/app-arm64-v8a-release.apk",
     "armeabi-v7a": "https://arpandowari.github.io/arpavibe/downloads/app-armeabi-v7a-release.apk",
     "x86_64": "https://arpandowari.github.io/arpavibe/downloads/app-x86_64-release.apk"
   },
-  "releaseNotes": "v3.5.3 — Auto-dismiss notification when song is stopped/paused and app is swiped from RAM, dismissible paused notification, instant 0ms player screen sync & hardware Equalizer.",
+  "releaseNotes": "v3.5.4 — Low-network playback resilience with adaptive timeouts & cross-provider fallback, plus Spotify/YouTube-style related Up Next suggestions without duplicate titles or loops.",
   "isForceUpdate": false
 }

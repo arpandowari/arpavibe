@@ -1,12 +1,12 @@
 {
-  "version": "3.5.6",
-  "buildNumber": 38,
+  "version": "3.5.7",
+  "buildNumber": 39,
   "apkUrl": "https://arpandowari.github.io/arpavibe/downloads/arpavibe-latest.apk",
   "abiApkUrls": {
     "arm64-v8a": "https://arpandowari.github.io/arpavibe/downloads/app-arm64-v8a-release.apk",
     "armeabi-v7a": "https://arpandowari.github.io/arpavibe/downloads/app-armeabi-v7a-release.apk",
     "x86_64": "https://arpandowari.github.io/arpavibe/downloads/app-x86_64-release.apk"
   },
-  "releaseNotes": "v3.5.6 — Fixed crashes during song playback by moving native Android audio effects off the UI thread with thread-safe locking, removing global audio mix fallback, and coalescing equalizer updates.",
+  "releaseNotes": "v3.5.7 — Fixed YouTube Karaoke/Vocal-Cut track matching & stronger vocal removal DSP, and wired ExoPlayer AuxEffectInfo so Reverb works properly.",
   "isForceUpdate": false
 }

@@ -1,12 +1,12 @@
 {
-  "version": "3.5.4",
-  "buildNumber": 36,
+  "version": "3.5.5",
+  "buildNumber": 37,
   "apkUrl": "https://arpandowari.github.io/arpavibe/downloads/arpavibe-latest.apk",
   "abiApkUrls": {
     "arm64-v8a": "https://arpandowari.github.io/arpavibe/downloads/app-arm64-v8a-release.apk",
     "armeabi-v7a": "https://arpandowari.github.io/arpavibe/downloads/app-armeabi-v7a-release.apk",
     "x86_64": "https://arpandowari.github.io/arpavibe/downloads/app-x86_64-release.apk"
   },
-  "releaseNotes": "v3.5.4 — Low-network playback resilience with adaptive timeouts & cross-provider fallback, plus Spotify/YouTube-style related Up Next suggestions without duplicate titles or loops.",
+  "releaseNotes": "v3.5.5 — Faster song loading, fixed notifications & app-close cleanup, multi-seed home recommendations, accurate audio quality badge, working equalizer Reverb + Karaoke/Instrumental mode, and fixed simplified Voice Search & Find Song.",
   "isForceUpdate": false
 }

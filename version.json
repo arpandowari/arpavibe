@@ -1,12 +1,12 @@
 {
-  "version": "3.5.9",
-  "buildNumber": 41,
+  "version": "3.5.10",
+  "buildNumber": 42,
   "apkUrl": "https://arpandowari.github.io/arpavibe/downloads/arpavibe-latest.apk",
   "abiApkUrls": {
     "arm64-v8a": "https://arpandowari.github.io/arpavibe/downloads/app-arm64-v8a-release.apk",
     "armeabi-v7a": "https://arpandowari.github.io/arpavibe/downloads/app-armeabi-v7a-release.apk",
     "x86_64": "https://arpandowari.github.io/arpavibe/downloads/app-x86_64-release.apk"
   },
-  "releaseNotes": "v3.5.9 — Intelligent Music Discovery & Personalized Recommendation Engine: multi-signal taste learning (likes, replays, completions, queue adds, playlist saves, search selections, and gentle gradual skips), weighted ranking with diversity and multilingual balance, unified cross-platform discovery across YouTube Music & JioSaavn, cold-start onboarding preferences, new home discovery sections (Made for you, Because you listened to, Discover new music, New for you, Trending for your taste), and Settings taste reset.",
+  "releaseNotes": "v3.5.10 — Reliable Lock-Screen & Media Notification Controls: fixed missing/unresponsive rewind and fast-forward buttons, non-blocking MediaItem updates so controls never stall, faster 2s notification position syncing, safer duration/position clamping, and unified v3.5.10 version display across Settings, About, Admin, Update Checker, and Backups.",
   "isForceUpdate": false
 }

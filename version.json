@@ -1,12 +1,12 @@
 {
-  "version": "3.5.10",
-  "buildNumber": 42,
+  "version": "3.5.11",
+  "buildNumber": 43,
   "apkUrl": "https://arpandowari.github.io/arpavibe/downloads/arpavibe-latest.apk",
   "abiApkUrls": {
     "arm64-v8a": "https://arpandowari.github.io/arpavibe/downloads/app-arm64-v8a-release.apk",
     "armeabi-v7a": "https://arpandowari.github.io/arpavibe/downloads/app-armeabi-v7a-release.apk",
     "x86_64": "https://arpandowari.github.io/arpavibe/downloads/app-x86_64-release.apk"
   },
-  "releaseNotes": "v3.5.10 — Reliable Lock-Screen & Media Notification Controls: fixed missing/unresponsive rewind and fast-forward buttons, non-blocking MediaItem updates so controls never stall, faster 2s notification position syncing, safer duration/position clamping, and unified v3.5.10 version display across Settings, About, Admin, Update Checker, and Backups.",
+  "releaseNotes": "v3.5.11 — Clean App Close & Notification Recovery (evicts stale FlutterEngineCache/AudioService on task swipe so reopening starts fresh; removes Stop on Close toggle), Private Code/QR Vibe Rooms (no public room exposure, minimal Firebase reads/writes, working Friend & Song Share flows), 'Similar' set first & default in Up Next with a new Settings Recommendations section, and Song Categories at the top of Home.",
   "isForceUpdate": false
 }

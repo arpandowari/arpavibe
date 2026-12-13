@@ -1,12 +1,12 @@
 {
-  "version": "3.5.7",
-  "buildNumber": 39,
+  "version": "3.5.8",
+  "buildNumber": 40,
   "apkUrl": "https://arpandowari.github.io/arpavibe/downloads/arpavibe-latest.apk",
   "abiApkUrls": {
     "arm64-v8a": "https://arpandowari.github.io/arpavibe/downloads/app-arm64-v8a-release.apk",
     "armeabi-v7a": "https://arpandowari.github.io/arpavibe/downloads/app-armeabi-v7a-release.apk",
     "x86_64": "https://arpandowari.github.io/arpavibe/downloads/app-x86_64-release.apk"
   },
-  "releaseNotes": "v3.5.7 — Fixed YouTube Karaoke/Vocal-Cut track matching & stronger vocal removal DSP, and wired ExoPlayer AuxEffectInfo so Reverb works properly.",
+  "releaseNotes": "v3.5.8 — Complete app-wide performance optimization: faster startup with lazy tabs & cache-first home screen, O(1) storage caching & batched writes, request coalescing & fault isolation for YouTube Music/JioSaavn, smarter diversified recommendations, and smoother UI rebuilds & image caching.",
   "isForceUpdate": false
 }

@@ -1,12 +1,12 @@
 {
-  "version": "3.5.12",
-  "buildNumber": 44,
+  "version": "3.5.13",
+  "buildNumber": 45,
   "apkUrl": "https://arpandowari.github.io/arpavibe/downloads/arpavibe-latest.apk",
   "abiApkUrls": {
     "arm64-v8a": "https://arpandowari.github.io/arpavibe/downloads/app-arm64-v8a-release.apk",
     "armeabi-v7a": "https://arpandowari.github.io/arpavibe/downloads/app-armeabi-v7a-release.apk",
     "x86_64": "https://arpandowari.github.io/arpavibe/downloads/app-x86_64-release.apk"
   },
-  "releaseNotes": "v3.5.12 — Strict Playback Context & Smart Queue Engine (preserves Daily Mix, Playlist, Album, Liked Songs & Manual Queue priority), Restrained Studio Redesign with semantic dark/light tokens, MiniPlayer & Full-Screen Player gestures (Swipe Down/Left/Right), Reduce Motion support, Resume Sync lyrics control, and Android MediaSession queue & media resumption integration.",
+  "releaseNotes": "v3.5.13 — Complete Light/Dark/Pure-Black OLED ArpaColors redesign across all screens, new Album & Artist detail views, Library Albums tab, Explore moods/genres/languages, persistent Sleep Timer with End of Current Song mode, morphing in-app Dynamic Music Pill (toggleable in Settings) with upgraded MiniPlayer Hero gestures, and Android 16+ Promoted Ongoing Live Update capsule bridge.",
   "isForceUpdate": false
 }

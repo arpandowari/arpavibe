@@ -1,12 +1,12 @@
 {
-  "version": "3.5.11",
-  "buildNumber": 43,
+  "version": "3.5.12",
+  "buildNumber": 44,
   "apkUrl": "https://arpandowari.github.io/arpavibe/downloads/arpavibe-latest.apk",
   "abiApkUrls": {
     "arm64-v8a": "https://arpandowari.github.io/arpavibe/downloads/app-arm64-v8a-release.apk",
     "armeabi-v7a": "https://arpandowari.github.io/arpavibe/downloads/app-armeabi-v7a-release.apk",
     "x86_64": "https://arpandowari.github.io/arpavibe/downloads/app-x86_64-release.apk"
   },
-  "releaseNotes": "v3.5.11 — Clean App Close & Notification Recovery (evicts stale FlutterEngineCache/AudioService on task swipe so reopening starts fresh; removes Stop on Close toggle), Private Code/QR Vibe Rooms (no public room exposure, minimal Firebase reads/writes, working Friend & Song Share flows), 'Similar' set first & default in Up Next with a new Settings Recommendations section, and Song Categories at the top of Home.",
+  "releaseNotes": "v3.5.12 — Strict Playback Context & Smart Queue Engine (preserves Daily Mix, Playlist, Album, Liked Songs & Manual Queue priority), Restrained Studio Redesign with semantic dark/light tokens, MiniPlayer & Full-Screen Player gestures (Swipe Down/Left/Right), Reduce Motion support, Resume Sync lyrics control, and Android MediaSession queue & media resumption integration.",
   "isForceUpdate": false
 }

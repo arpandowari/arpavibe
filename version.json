@@ -1,12 +1,12 @@
 {
-  "version": "3.5.13",
-  "buildNumber": 45,
+  "version": "3.5.14",
+  "buildNumber": 46,
   "apkUrl": "https://arpandowari.github.io/arpavibe/downloads/arpavibe-latest.apk",
   "abiApkUrls": {
     "arm64-v8a": "https://arpandowari.github.io/arpavibe/downloads/app-arm64-v8a-release.apk",
     "armeabi-v7a": "https://arpandowari.github.io/arpavibe/downloads/app-armeabi-v7a-release.apk",
     "x86_64": "https://arpandowari.github.io/arpavibe/downloads/app-x86_64-release.apk"
   },
-  "releaseNotes": "v3.5.13 — Complete Light/Dark/Pure-Black OLED ArpaColors redesign across all screens, new Album & Artist detail views, Library Albums tab, Explore moods/genres/languages, persistent Sleep Timer with End of Current Song mode, morphing in-app Dynamic Music Pill (toggleable in Settings) with upgraded MiniPlayer Hero gestures, and Android 16+ Promoted Ongoing Live Update capsule bridge.",
+  "releaseNotes": "v3.5.14 — Android 15 (targetSdk 35) upgrade, repaired AudioService & MediaSession lifecycle (keeps notification controls reliable across stops & transitions), centered Splash Screen with Android 12+ safe-zone transparent icons & matched Launch/Normal themes, OEM Capability Registry (Origin Island, realme Live Alerts, OPPO/OnePlus Live Alerts, Samsung Now Bar, AOD), and System Media Diagnostics screen.",
   "isForceUpdate": false
 }

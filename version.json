@@ -1,12 +1,12 @@
 {
-  "version": "3.5.14",
-  "buildNumber": 46,
+  "version": "3.5.15",
+  "buildNumber": 47,
   "apkUrl": "https://arpandowari.github.io/arpavibe/downloads/arpavibe-latest.apk",
   "abiApkUrls": {
     "arm64-v8a": "https://arpandowari.github.io/arpavibe/downloads/app-arm64-v8a-release.apk",
     "armeabi-v7a": "https://arpandowari.github.io/arpavibe/downloads/app-armeabi-v7a-release.apk",
     "x86_64": "https://arpandowari.github.io/arpavibe/downloads/app-x86_64-release.apk"
   },
-  "releaseNotes": "v3.5.14 — Android 15 (targetSdk 35) upgrade, repaired AudioService & MediaSession lifecycle (keeps notification controls reliable across stops & transitions), centered Splash Screen with Android 12+ safe-zone transparent icons & matched Launch/Normal themes, OEM Capability Registry (Origin Island, realme Live Alerts, OPPO/OnePlus Live Alerts, Samsung Now Bar, AOD), and System Media Diagnostics screen.",
+  "releaseNotes": "v3.5.15 — Arpa Island (in-app & opt-in global floating music pill with theme-matched colors and responsive swipe-to-skip), Arpa AOD & MediaSession enhancements (browsable library, artwork normalization & OEM diagnostics), 2x2 dynamic artwork collages for Made For You & Daily Mixes, floating bottom pill without side blocks, and mobile-first Admin Live Chat & Support Tickets.",
   "isForceUpdate": false
 }

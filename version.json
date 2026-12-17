@@ -1,12 +1,12 @@
 {
-  "version": "3.5.17",
-  "buildNumber": 49,
+  "version": "3.5.18",
+  "buildNumber": 50,
   "apkUrl": "https://arpandowari.github.io/arpavibe/downloads/arpavibe-latest.apk",
   "abiApkUrls": {
     "arm64-v8a": "https://arpandowari.github.io/arpavibe/downloads/app-arm64-v8a-release.apk",
     "armeabi-v7a": "https://arpandowari.github.io/arpavibe/downloads/app-armeabi-v7a-release.apk",
     "x86_64": "https://arpandowari.github.io/arpavibe/downloads/app-x86_64-release.apk"
   },
-  "releaseNotes": "v3.5.17 — Direct native MediaSessionCompat sync (fixes MediaSession Inactive on iQOO OriginOS / Android 16 Control Center & Notification Player) with native album artwork caching.",
+  "releaseNotes": "v3.5.18 — Single-pill priority (top Arpa Island takes priority over bottom mini-player), removed unused OEM Compatibility menu, updated audio_service (^0.18.15) & just_audio (^0.9.42) with SeekHandler on AudioPlayerHandler.",
   "isForceUpdate": false
 }

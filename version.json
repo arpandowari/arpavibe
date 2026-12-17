@@ -1,12 +1,12 @@
 {
-  "version": "3.5.16",
-  "buildNumber": 48,
+  "version": "3.5.17",
+  "buildNumber": 49,
   "apkUrl": "https://arpandowari.github.io/arpavibe/downloads/arpavibe-latest.apk",
   "abiApkUrls": {
     "arm64-v8a": "https://arpandowari.github.io/arpavibe/downloads/app-arm64-v8a-release.apk",
     "armeabi-v7a": "https://arpandowari.github.io/arpavibe/downloads/app-armeabi-v7a-release.apk",
     "x86_64": "https://arpandowari.github.io/arpavibe/downloads/app-x86_64-release.apk"
   },
-  "releaseNotes": "v3.5.16 — Fixed Android 16 & iQOO/vivo MediaSession notification sync (full Play/Pause/Prev/Next/Seek/Voice Search controls), fixed Global Arpa Island play/pause double-toggle bug, centered Arpa Island positioning, added Messenger-style drag-to-dismiss target, and removed non-functional OEM AOD settings option.",
+  "releaseNotes": "v3.5.17 — Direct native MediaSessionCompat sync (fixes MediaSession Inactive on iQOO OriginOS / Android 16 Control Center & Notification Player) with native album artwork caching.",
   "isForceUpdate": false
 }

@@ -1,12 +1,12 @@
 {
-  "version": "3.5.15",
-  "buildNumber": 47,
+  "version": "3.5.16",
+  "buildNumber": 48,
   "apkUrl": "https://arpandowari.github.io/arpavibe/downloads/arpavibe-latest.apk",
   "abiApkUrls": {
     "arm64-v8a": "https://arpandowari.github.io/arpavibe/downloads/app-arm64-v8a-release.apk",
     "armeabi-v7a": "https://arpandowari.github.io/arpavibe/downloads/app-armeabi-v7a-release.apk",
     "x86_64": "https://arpandowari.github.io/arpavibe/downloads/app-x86_64-release.apk"
   },
-  "releaseNotes": "v3.5.15 — Arpa Island (in-app & opt-in global floating music pill with theme-matched colors and responsive swipe-to-skip), Arpa AOD & MediaSession enhancements (browsable library, artwork normalization & OEM diagnostics), 2x2 dynamic artwork collages for Made For You & Daily Mixes, floating bottom pill without side blocks, and mobile-first Admin Live Chat & Support Tickets.",
+  "releaseNotes": "v3.5.16 — Fixed Android 16 & iQOO/vivo MediaSession notification sync (full Play/Pause/Prev/Next/Seek/Voice Search controls), fixed Global Arpa Island play/pause double-toggle bug, centered Arpa Island positioning, added Messenger-style drag-to-dismiss target, and removed non-functional OEM AOD settings option.",
   "isForceUpdate": false
 }

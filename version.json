@@ -1,12 +1,12 @@
 {
-  "version": "3.5.21",
-  "buildNumber": 53,
+  "version": "3.5.22",
+  "buildNumber": 54,
   "apkUrl": "https://arpandowari.github.io/arpavibe/downloads/arpavibe-latest.apk",
   "abiApkUrls": {
     "arm64-v8a": "https://arpandowari.github.io/arpavibe/downloads/app-arm64-v8a-release.apk",
     "armeabi-v7a": "https://arpandowari.github.io/arpavibe/downloads/app-armeabi-v7a-release.apk",
     "x86_64": "https://arpandowari.github.io/arpavibe/downloads/app-x86_64-release.apk"
   },
-  "releaseNotes": "v3.5.21 — Fixed Media3 MediaLibraryService browse root IDs (arpavibe://root & arpavibe://recent_root) for external controllers, Android Auto, WearOS, and Media Resumption.",
+  "releaseNotes": "v3.5.22 — Fixed global floating island artwork & Play/Pause/Prev/Next controls with interactive SeekBar, Rewind/Forward 10s, Favorite button; hid in-app top pill on full-screen PlayerScreen; fixed duplicate push notifications; added BootReceiver & audio/* ACTION_VIEW support.",
   "isForceUpdate": false
 }

@@ -1,12 +1,12 @@
 {
-  "version": "3.5.20",
-  "buildNumber": 52,
+  "version": "3.5.21",
+  "buildNumber": 53,
   "apkUrl": "https://arpandowari.github.io/arpavibe/downloads/arpavibe-latest.apk",
   "abiApkUrls": {
     "arm64-v8a": "https://arpandowari.github.io/arpavibe/downloads/app-arm64-v8a-release.apk",
     "armeabi-v7a": "https://arpandowari.github.io/arpavibe/downloads/app-armeabi-v7a-release.apk",
     "x86_64": "https://arpandowari.github.io/arpavibe/downloads/app-x86_64-release.apk"
   },
-  "releaseNotes": "v3.5.20 — Migrated Android background playback to official AndroidX Media3 (MediaSession, MediaLibraryService, MediaButtonReceiver) with embedded album artwork bytes, shared FlutterEngine bridge, Android 13-16 Control Center sync, and Google Assistant voice command routing.",
+  "releaseNotes": "v3.5.21 — Fixed Media3 MediaLibraryService browse root IDs (arpavibe://root & arpavibe://recent_root) for external controllers, Android Auto, WearOS, and Media Resumption.",
   "isForceUpdate": false
 }

@@ -17,6 +17,7 @@ document.addEventListener('DOMContentLoaded', () => {
     
     navToggle.addEventListener('click', () => {
         navMenu.classList.toggle('active');
+        navToggle.setAttribute('aria-expanded', String(navMenu.classList.contains('active')));
         const icon = navToggle.querySelector('i');
         if (navMenu.classList.contains('active')) {
             icon.className = 'fa-solid fa-xmark';
@@ -26,9 +27,10 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // Close mobile nav when clicking a link
-    document.querySelectorAll('.nav-item').forEach(link => {
+    document.querySelectorAll('#navMenu a').forEach(link => {
         link.addEventListener('click', () => {
             navMenu.classList.remove('active');
+            navToggle.setAttribute('aria-expanded', 'false');
             navToggle.querySelector('i').className = 'fa-solid fa-bars-staggered';
         });
     });
@@ -138,8 +140,8 @@ document.addEventListener('DOMContentLoaded', () => {
             chip.classList.add('active');
 
             // Apply solid theme transition via CSS variables
-            document.documentElement.style.setProperty('--vibe-accent', data.accent);
-            document.documentElement.style.setProperty('--vibe-accent-hover', data.hover);
+            document.getElementById('vibe-tuner').style.setProperty('--vibe-accent', data.accent);
+            document.getElementById('vibe-tuner').style.setProperty('--vibe-accent-hover', data.hover);
 
             // Update DOM text
             vibeDescription.textContent = data.desc;

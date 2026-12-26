@@ -51,7 +51,8 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <!-- CSS Stylesheet -->
-    <link rel="stylesheet" href="style.css?v=20261222">
+    <script src="theme.js?v=20261226"></script>
+    <link rel="stylesheet" href="style.css?v=20261226">
     
     <!-- JSON-LD Structured Data Schema: MobileApplication & Creator -->
     <script type="application/ld+json">
@@ -278,9 +279,12 @@
                 <a href="#faq" class="nav-item">FAQs</a>
                 <a href="#download-section" class="btn btn-primary btn-nav"><i class="fa-brands fa-android"></i> Download APK</a>
             </nav>
-            <button class="nav-toggle" aria-label="Toggle Navigation Menu" aria-controls="navMenu" aria-expanded="false" id="navToggle">
-                <i class="fa-solid fa-bars-staggered"></i>
-            </button>
+            <div class="nav-controls">
+                <button class="theme-toggle" type="button" data-theme-toggle aria-label="Dark mode" aria-pressed="true" title="Switch to light mode" hidden><svg data-icon="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg><svg data-icon="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.9 13.4A9 9 0 0 1 10.6 3.1 9 9 0 1 0 20.9 13.4z"/></svg></button>
+                <button class="nav-toggle" aria-label="Toggle Navigation Menu" aria-controls="navMenu" aria-expanded="false" id="navToggle">
+                <svg viewBox="0 0 24 24" aria-hidden="true" data-menu-icon><path d="M4 6h16M4 12h16M4 18h16"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" data-close-icon><path d="m6 6 12 12M18 6 6 18"/></svg>
+                </button>
+            </div>
         </div>
     </header>
 
@@ -1154,6 +1158,6 @@
     </footer>
 
     <!-- JS Scripts -->
-    <script src="app.js?v=20261222"></script>
+    <script src="app.js?v=20261226"></script>
 </body>
 </html>

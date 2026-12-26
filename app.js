@@ -174,7 +174,9 @@ document.addEventListener('DOMContentLoaded', () => {
         isPlaying = !isPlaying;
         
         if (isPlaying) {
-            playPauseBtn.innerHTML = '<i class="fa-solid fa-pause"></i>';
+            playPauseBtn.querySelector("[data-player-play]").setAttribute("hidden", "");
+            playPauseBtn.querySelector("[data-player-pause]").removeAttribute("hidden");
+            playPauseBtn.setAttribute("aria-label", "Pause demo");
             albumDisc.classList.add('playing');
             
             // Start simulation interval
@@ -189,7 +191,9 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
             }, 1000);
         } else {
-            playPauseBtn.innerHTML = '<i class="fa-solid fa-play"></i>';
+            playPauseBtn.querySelector("[data-player-pause]").setAttribute("hidden", "");
+            playPauseBtn.querySelector("[data-player-play]").removeAttribute("hidden");
+            playPauseBtn.setAttribute("aria-label", "Play demo");
             albumDisc.classList.remove('playing');
             clearInterval(playInterval);
         }
